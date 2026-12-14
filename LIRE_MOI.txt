@@ -1,0 +1,7 @@
+VERSION WEB — PUBLICATION
+1. Décompresser le dossier et déposer ses fichiers dans un dépôt GitHub.
+2. Sur https://render.com/ créer un Web Service depuis ce dépôt (ou utiliser le Blueprint render.yaml).
+3. Build Command : pip install -r requirements.txt ; Start Command : python server.py.
+4. Une fois le service publié, ouvrir son URL HTTPS. Ajouter /host à cette URL pour afficher le QR code à projeter.
+5. Les participants ouvrent le lien sur leur téléphone, même sur des réseaux différents.
+Le classement est commun aux joueurs du même mode. Les sessions restent en mémoire du serveur : un redémarrage les efface. Utiliser une seule instance. Un hébergement gratuit peut se mettre en veille. Ne pas utiliser de noms complets si un pseudonyme suffit. Tester avant la formation.
